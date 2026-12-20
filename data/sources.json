@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Large language model (excerpt)",
+    "format": "PDF",
+    "pages": 3,
+    "url": "https://en.wikipedia.org/wiki/Large_language_model",
+    "license": "CC BY-SA 4.0 (Wikipedia)",
+    "retrieved": "2026-12-20",
+    "file": "01_large_language_model.pdf"
+  },
+  {
+    "title": "Generative AI (excerpt)",
+    "format": "PDF",
+    "pages": 4,
+    "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+    "license": "CC BY-SA 4.0 (Wikipedia)",
+    "retrieved": "2026-12-20",
+    "file": "02_generative_artificial_intelligence.pdf"
+  },
+  {
+    "title": "Retrieval-augmented generation (excerpt)",
+    "format": "PDF",
+    "pages": 4,
+    "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+    "license": "CC BY-SA 4.0 (Wikipedia)",
+    "retrieved": "2026-12-20",
+    "file": "03_retrieval_augmented_generation.pdf"
+  },
+  {
+    "title": "Transformer (deep learning) (excerpt)",
+    "format": "PDF",
+    "pages": 4,
+    "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+    "license": "CC BY-SA 4.0 (Wikipedia)",
+    "retrieved": "2026-12-20",
+    "file": "04_transformer_deep_learning_architecture.pdf"
+  },
+  {
+    "title": "Prompt engineering (excerpt)",
+    "format": "PDF",
+    "pages": 4,
+    "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+    "license": "CC BY-SA 4.0 (Wikipedia)",
+    "retrieved": "2026-12-20",
+    "file": "05_prompt_engineering.pdf"
+  }
+]
